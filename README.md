@@ -14,7 +14,7 @@ Connect your Astro site to WordPress using the RequestDesk Headless API.
 
 ### Setup
 
-1. Install the [RequestDesk Connector](https://github.com/contentbasis/requestdesk-wordpress) plugin on your WordPress site
+1. Install the [RequestDesk Connector](https://github.com/brentwpeterson/requestdesk-wordpress) plugin on your WordPress site
 2. Go to **RequestDesk > Headless API** in WordPress admin
 3. Generate an API key
 4. Add environment variables to your Astro project:
