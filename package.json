@@ -1,0 +1,48 @@
+{
+  "name": "@requestdesk/astro",
+  "version": "0.1.0",
+  "description": "Astro components and utilities for RequestDesk integrations",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./wordpress": {
+      "types": "./dist/wordpress/index.d.ts",
+      "import": "./dist/wordpress/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "astro",
+    "requestdesk",
+    "wordpress",
+    "headless-cms",
+    "typescript"
+  ],
+  "author": "RequestDesk <hello@requestdesk.ai>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/contentbasis/requestdesk-astro.git"
+  },
+  "bugs": {
+    "url": "https://github.com/contentbasis/requestdesk-astro/issues"
+  },
+  "homepage": "https://github.com/contentbasis/requestdesk-astro#readme",
+  "devDependencies": {
+    "typescript": "^5.3.0"
+  },
+  "peerDependencies": {
+    "astro": ">=4.0.0"
+  }
+}
